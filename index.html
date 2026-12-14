@@ -12,7 +12,7 @@ section{margin:46px 0 14px;gap:8px}h2{font-size:24px;margin-block:0;gap:12px}sec
 </style></head><body>
 <nav><a href="./"><img src="/tail.svg" alt="">深蓝手记</a><a href="#notes">随笔</a><button onclick="document.querySelector('dialog').showModal()">关于</button><a href="https://github.com/sumingwjl">GitHub ↗</a></nav>
 <header><small>DEEP BLUE　 /　 FIELD NOTES</small><h1>Kobayashi<span>.</span></h1>
-<p>做应用安全，折腾 AI 和家里的服务器。<br>我负责排查问题，大肥鱼负责陪我熬夜。</p><a href="#notes">翻翻手记　↓</a><img src="/whale.webp" alt="蓝发女仆大肥鱼正在敲键盘"></header>
+<p>做应用安全，折腾 AI 和家里的服务器。<br>我负责排查问题，大肥鱼负责陪我熬夜。</p><a href="#notes">翻翻手记　↓</a><img src="/whale.webp?v=3" alt="蓝色长发的大肥鱼拿着小棕瓶挥手打招呼"></header>
 <main id="notes"><section><h2>随笔 <small>05</small></h2><button aria-pressed="true">全部</button><button>AI</button><button>安全</button><button>实验室</button></section>
 <details><summary><i>安全</i><b>长得像网口，插上却提示「U 盘已接入」</b><time>2026.12.14</time></summary><article><p>一把扫码枪，线的另一头是个带卡扣的水晶头。第一次看到它，我顺口就叫它「网口」。直到把线插上平板，屏幕弹出一句「U 盘已接入」。拔下来，又提示 U 盘已拔出。</p><p>这两条提示挺有意思。它们说明系统感知到了外设的插拔。至于扫码枪是不是存储设备，还得看系统如何识别它。厂商完全可能把几类外设的提示文案写成同一句。</p><p>后来再记这种笔记，我会分三栏写，接口长什么样、系统报了什么、设备实际上能做什么。第一栏写错一个名词，后面很容易花半天去研究一条根本不存在的网线。</p></article></details>
 <details><summary><i>AI</i><b>三十个人用模型，到底算几路并发？</b><time>2026.12.14</time></summary><article><p>给团队估算模型用量时，我一开始盯着人数。三十个人，平时也就几个人同时开任务，看上去压力不大。直到我把一个任务的时间线摊开。</p><p>假设三个人各跑一个任务，每个任务同时派出四个子 Agent。光子任务就有十二路。要是它们刚好都在读一份长文档，最先让人难受的可能是点完按钮半天没出第一个字。</p><p>所以我想看的演示很简单。先让几个长任务一起跑，再临时插进来一句短问题。等这句话的答案出来，看看过去了几秒。这更接近同事坐在工位上的感受。</p></article></details>
